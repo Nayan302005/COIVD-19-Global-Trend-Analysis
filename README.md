@@ -147,11 +147,3 @@ The pandemic demonstrated the importance of data-driven decision-making in publi
 This project showcases how data analysis techniques can be applied to real-world healthcare datasets. Through statistical exploration and visualization, valuable insights can be extracted to better understand the global impact of COVID-19.
 
 ---
-
-<div align="center">
-
-### ⭐ Star this repository if you found it useful!
-
-Made with ❤️ using Python, NumPy, Pandas & Matplotlib
-
-</div>
